@@ -1,0 +1,1899 @@
+============================================================
+WASTE COLLECTION — DAILY EXECUTIVE SUMMARY — 2026-08-13
+============================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------
+#1 RISK: 9 of 64 requested sites (14.1%) are deferred and require manual action.
+CONGESTION: MANJERI MRF has the longest estimated queue wait (1 min for an arrival in the 12:00 hour).
+SAFETY REVIEW: 21 overload-allowance trip(s) and 16 trip(s) over 100 km.
+
+TOP-LINE
+----------------------------------------
+Physical sites served/requested: 55 / 64 (85.9%)
+Request rows received:           65
+Rows combined by site:            1
+Total waste requested:          133,170 kg
+Total waste collected:          126,900 kg
+Waste not collected:            6,270 kg (4.7%)
+Vehicles deployed / available:  47 / 127
+Total distance:                  4,154.4 km
+Known/calculated cost:           ₹42,718
+External/FTP quotes required:     1 item(s)
+Unassigned / deferred:           9 (14.1%) — #1 RISK
+
+MATERIAL BREAKDOWN
+----------------------------------------
+Mixed:               43,800 kg  ( 34.5%)  15 site(s)
+Reject:              54,300 kg  ( 42.8%)  24 site(s)
+Recyclable:          15,600 kg  ( 12.3%)  9 site(s)
+Cloth waste:              0 kg  (  0.0%)  0 site(s)
+Bsk:                  4,200 kg  (  3.3%)  3 site(s)
+Glass Waste:          5,000 kg  (  3.9%)  2 site(s)
+Hms:                  2,000 kg  (  1.6%)  1 site(s)
+Sweeping Reject:      2,000 kg  (  1.6%)  1 site(s)
+
+FLEET UTILIZATION
+----------------------------------------
+District vehicles used / available: 47 / 127; idle: 80
+External/FTP items: 1; 7,000 kg; known quoted cost: none supplied; manual quotes required: 1
+Overload-allowance trips: 21 — SAFETY FLAG
+LSG clearance trips: 6
+Long trips >100 km: 16 — SAFETY FLAG
+Vehicles finishing overtime: 0 (informational; not rejected)
+
+FACILITY STATUS
+----------------------------------------
+Facilities using capacity tolerance: 0
+Facilities above the tolerated capacity ceiling: 0
+Worst queue: MANJERI MRF, 12:00 hour — 1 min estimated wait
+
+RISKS / EXCEPTIONS
+----------------------------------------
+Top deferred reasons: B2B_UNDERUTILIZED: 9
+Flagged facility capacity-tolerance uses: 0
+Hard facility capacity violations: 0
+
+NOTES
+----------------------------------------
+Cost uses ₹8/km for vans and ₹17/km for trucks. Cost and travel time are planning estimates.
+
+DETAILED OPERATIONAL REPORT
+============================================================
+
+SAFETY WARNING
+----------------------------------------
+4 Wheel vehicles may carry up to 2,500 kg and 6 Wheel vehicles up to 5,000 kg; other vehicles may use up to 10% above stated capacity.
+Confirm legal gross weight, axle-load, insurance, road, and
+operational safety limits before approving these trips.
+Trips using the overload allowance: 21
+Trips over 100 km: 16
+
+HOW TO READ THIS REPORT
+----------------------------------------
+Assigned locations have a vehicle, stop order, and disposal facility.
+Deferred locations were not forced into an invalid plan. Each one shows
+the first hard constraint that blocked it and a suggested next action.
+Warnings require dispatcher review but do not automatically reject a trip.
+
+OVERALL STATISTICS
+----------------------------------------
+Vehicles used:        47
+Total distance:       4,154.4 km  (ORS driving-hgv road distance)
+Total duration:       231h 10m  (sum of first-departure-to-finish time)
+Total waste pickup:   126,900 kg
+Unassigned locations: 9
+
+EFFICIENCY METRICS
+----------------------------------------
+Distance per kg:      0.0327 km/kg
+Collection rate:      30.5 kg/km
+Avg per vehicle:      2,700 kg/vehicle
+
+COST METRICS
+----------------------------------------
+4 Wheel trip cost:    ₹24,721
+6 Wheel trip cost:    ₹17,997
+Known/calculated cost: ₹42,718
+Known-cost kg:         119,900 kg
+Known cost per kg:     ₹0.36/kg
+Manual external/FTP quotes: 1 required
+
+TRIP ASSIGNMENT DETAILS
+----------------------------------------
+Trip 1:
+  Trip type: LSG clearance collection
+  Vehicle: KL71C224
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: KONARI MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:34
+  Trip departure: 08:41
+  Vehicle work deadline: 18:41
+  Actual work end: 12:57
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:57
+  Route: KONARI MRF -> Kuruvattoor HKS CP -> KONARI MRF
+  Stops: Kuruvattoor HKS CP
+  Load: 3,000 kg
+  Route distance: 29.8 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹506
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 2:
+  Trip type: LSG single collection point
+  Vehicle: KL10BE5514
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 10:39
+  Trip departure: 08:30
+  Vehicle work deadline: 18:30
+  Actual work end: 11:28
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:28
+  Route: MANJERI MRF -> Vettathoor H.K.S MCF -> MANJERI MRF
+  Stops: Vettathoor H.K.S MCF
+  Load: 1,500 kg
+  Route distance: 53.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹431
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 3:
+  Trip type: LSG clearance collection
+  Vehicle: KL10BK5898
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 10:11
+  Trip departure: 08:34
+  Vehicle work deadline: 18:34
+  Actual work end: 10:49
+  Post-disposal break: 15 minutes
+  Vehicle ready: 10:49
+  Route: MANJERI MRF -> Chokkad H.K.S - MCF -> MANJERI MRF
+  Stops: Chokkad H.K.S - MCF
+  Load: 1,000 kg
+  Route distance: 48.7 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹390
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 4:
+  Trip type: LSG clearance collection
+  Vehicle: KL77A4908
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 10:17
+  Trip departure: 08:28
+  Vehicle work deadline: 18:28
+  Actual work end: 10:55
+  Post-disposal break: 15 minutes
+  Vehicle ready: 10:55
+  Route: VERRA MRF -> PERUVAYAL HKS CP -> VERRA MRF
+  Stops: PERUVAYAL HKS CP
+  Load: 1,000 kg
+  Route distance: 59.7 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹478
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 5:
+  Trip type: LSG clearance collection
+  Vehicle: KL03Y0269
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 10:11
+  Trip departure: 08:34
+  Vehicle work deadline: 18:34
+  Actual work end: 10:49
+  Post-disposal break: 15 minutes
+  Vehicle ready: 10:49
+  Route: THAMARASSERY MRF -> Karashery H.K.S - CP -> THAMARASSERY MRF
+  Stops: Karashery H.K.S - CP
+  Load: 1,000 kg
+  Route distance: 46.0 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹368
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 6:
+  Trip type: LSG single collection point
+  Vehicle: KL26M7220
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:03
+  Trip departure: 08:27
+  Vehicle work deadline: 18:27
+  Actual work end: 12:03
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:03
+  Route: THAMARASSERY MRF -> Naduvannur H.K.S - CP -> THAMARASSERY MRF
+  Stops: Naduvannur H.K.S - CP
+  Load: 2,000 kg
+  Route distance: 57.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹462
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 7:
+  Trip type: LSG single collection point
+  Vehicle: KL41T9385
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:27
+  Trip departure: 07:46
+  Vehicle work deadline: 17:46
+  Actual work end: 12:16
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:16
+  Route: THAMARASSERY MRF -> Vanimmal H.K.S - CP -> THAMARASSERY MRF
+  Stops: Vanimmal H.K.S - CP
+  Load: 1,500 kg
+  Route distance: 145.6 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,165
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 8:
+  Trip type: LSG single collection point
+  Vehicle: KL10BL0599
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 10:57
+  Trip departure: 08:34
+  Vehicle work deadline: 18:34
+  Actual work end: 11:46
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:46
+  Route: MANJERI MRF -> Peruvallur HKS MCF -> MANJERI MRF
+  Stops: Peruvallur HKS MCF
+  Load: 1,500 kg
+  Route distance: 71.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹570
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 9:
+  Trip type: LSG clearance collection
+  Vehicle: KL10BL3905
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 11:15
+  Trip departure: 08:49
+  Vehicle work deadline: 18:49
+  Actual work end: 11:57
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:57
+  Route: MANJERI MRF -> Nannambra H.K.S MCF -> MANJERI MRF
+  Stops: Nannambra H.K.S MCF
+  Load: 1,200 kg
+  Route distance: 90.8 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹726
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 80.0%
+
+Trip 10:
+  Trip type: LSG single collection point
+  Vehicle: KL11BX8662
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 11:38
+  Trip departure: 07:52
+  Vehicle work deadline: 17:52
+  Actual work end: 12:38
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:38
+  Route: MANJERI MRF -> Vettom HKS MCF -> MANJERI MRF
+  Stops: Vettom HKS MCF
+  Load: 2,000 kg
+  Route distance: 131.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,055
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 11:
+  Trip type: LSG single collection point
+  Vehicle: KL11BY3703
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 12:02
+  Trip departure: 08:06
+  Vehicle work deadline: 18:06
+  Actual work end: 13:02
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:02
+  Route: MANJERI MRF -> Ponnani MCF 2 -> MANJERI MRF
+  Stops: Ponnani MCF 2
+  Load: 2,000 kg
+  Route distance: 142.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,142
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 12:
+  Trip type: LSG clearance collection
+  Vehicle: KL57AA7163
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 13:06
+  Trip departure: 07:51
+  Vehicle work deadline: 17:51
+  Actual work end: 14:51
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:51
+  Route: VERRA MRF -> Parappanagadi H.K.S MCF -> VERRA MRF
+  Stops: Parappanagadi H.K.S MCF
+  Load: 4,000 kg
+  Route distance: 128.2 km
+  Travel-time source: ORS duration
+  Clearance flag: LSG_CLEARANCE: requested below normal full-load utilization
+  Vehicle selection: LSG clearance: utilization minimum waived; selected the lowest estimated-cost eligible vehicle.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹2,179
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 13:
+  Trip type: LSG single collection point
+  Vehicle: KL48R6761
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:45
+  Trip departure: 08:14
+  Vehicle work deadline: 18:14
+  Actual work end: 12:45
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:45
+  Route: THAMARASSERY MRF -> Vallikkunnu H.K.S MCF -> THAMARASSERY MRF
+  Stops: Vallikkunnu H.K.S MCF
+  Load: 2,000 kg
+  Route distance: 112.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Normal LSG: selected the lowest estimated-cost full-load eligible vehicle.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹903
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 14:
+  Trip type: government_single
+  Vehicle: KL56T6011
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 10:43
+  Trip departure: 08:02
+  Vehicle work deadline: 18:02
+  Actual work end: 11:21
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:21
+  Route: THAMARASSERY MRF -> Kavilumpara -> VERRA MRF
+  Stops: Kavilumpara
+  Load: 1,000 kg
+  Route distance: 110.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹882
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 15:
+  Trip type: government_single
+  Vehicle: KL57AC8803
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:37
+  Trip departure: 08:38
+  Vehicle work deadline: 18:38
+  Actual work end: 12:59
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:59
+  Route: VERRA MRF -> Narikkuni - CP -> VERRA MRF
+  Stops: Narikkuni - CP
+  Load: 3,000 kg
+  Route distance: 38.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹654
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 16:
+  Trip type: government_single
+  Vehicle: KL57X7639
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 14:07
+  Trip departure: 11:20
+  Vehicle work deadline: 21:20
+  Actual work end: 15:29
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:29
+  Route: VERRA MRF -> Kizhakkoth - CP -> VERRA MRF
+  Stops: Kizhakkoth - CP
+  Load: 3,000 kg
+  Route distance: 27.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹473
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 17:
+  Trip type: government_single
+  Vehicle: KL12P5285
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 12:09
+  Trip departure: 08:54
+  Vehicle work deadline: 18:54
+  Actual work end: 13:31
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:31
+  Route: THAMARASSERY MRF -> MAVOOR -> THAMARASSERY MRF
+  Stops: MAVOOR
+  Load: 3,000 kg
+  Route distance: 54.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹931
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 18:
+  Trip type: government_single
+  Vehicle: KL57AB0827
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 10:40
+  Trip departure: 08:28
+  Vehicle work deadline: 18:28
+  Actual work end: 11:28
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:28
+  Route: THAMARASSERY MRF -> PERUVAYAL -> THAMARASSERY MRF
+  Stops: PERUVAYAL
+  Load: 1,500 kg
+  Route distance: 59.7 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹478
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 19:
+  Trip type: B2B best cluster
+  Vehicle: KL57AB5304
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 09:49
+  Trip departure: 07:39
+  Vehicle work deadline: 17:39
+  Actual work end: 10:27
+  Post-disposal break: 15 minutes
+  Vehicle ready: 10:27
+  Route: THAMARASSERY MRF -> NIT CALICUT -> Malabar Medical College Hospital & Research Center - Default -> THAMARASSERY MRF
+  Stops: NIT CALICUT, Malabar Medical College Hospital & Research Center - Default
+  Load: 1,000 kg
+  Route distance: 79.4 km
+  Travel-time source: ORS duration
+  Vehicle selection: B2B: selected vehicle and facility together from complete feasible plans using actual loading, live queue, return-home cost, overtime, and workload fairness.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹635
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 20:
+  Trip type: government_single
+  Vehicle: KL57AB5348
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: KINALOOR TRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 11:09
+  Trip departure: 08:01
+  Vehicle work deadline: 18:01
+  Actual work end: 12:25
+  Post-disposal break: 15 minutes
+  Vehicle ready: 12:05
+  Route: THAMARASSERY MRF -> VADAKARA MUNICIPALITY -> KINALOOR TRF -> THAMARASSERY MRF
+  Stops: VADAKARA MUNICIPALITY
+  Load: 1,800 kg
+  Route distance: 119.2 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹954
+  WARNING: trip exceeds 100 km
+  Empty return to home: 18.1 km to THAMARASSERY MRF
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 120.0%
+  WARNING: overload allowance used: +300 kg (20.0% above stated capacity)
+
+Trip 21:
+  Trip type: government_single
+  Vehicle: KL57AB7807
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 12:45
+  Trip departure: 10:33
+  Vehicle work deadline: 20:33
+  Actual work end: 13:36
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:36
+  Route: THAMARASSERY MRF -> Kuruvattoor - CP -> THAMARASSERY MRF
+  Stops: Kuruvattoor - CP
+  Load: 1,600 kg
+  Route distance: 55.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹448
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 106.7%
+  WARNING: overload allowance used: +100 kg (6.7% above stated capacity)
+
+Trip 22:
+  Trip type: government_single
+  Vehicle: KL57Q7033
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 13:05
+  Trip departure: 11:16
+  Vehicle work deadline: 21:16
+  Actual work end: 13:51
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:51
+  Route: THAMARASSERY MRF -> KAKKUR -> THAMARASSERY MRF
+  Stops: KAKKUR
+  Load: 1,400 kg
+  Route distance: 41.0 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹328
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 93.3%
+
+Trip 23:
+  Trip type: government_single
+  Vehicle: KL18AC5130
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: KINALOOR TRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 12:39
+  Trip departure: 08:12
+  Vehicle work deadline: 18:12
+  Actual work end: 14:44
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:24
+  Route: THAMARASSERY MRF -> THIKKODI CP -> KINALOOR TRF -> THAMARASSERY MRF
+  Stops: THIKKODI CP
+  Load: 4,000 kg
+  Route distance: 98.4 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,673
+  Empty return to home: 18.1 km to THAMARASSERY MRF
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 24:
+  Trip type: government_single
+  Vehicle: KL57W0846
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 13:22
+  Trip departure: 11:28
+  Vehicle work deadline: 21:28
+  Actual work end: 14:11
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:11
+  Route: THAMARASSERY MRF -> THIRUVAMBADY GP -> THAMARASSERY MRF
+  Stops: THIRUVAMBADY GP
+  Load: 1,500 kg
+  Route distance: 41.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹329
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 25:
+  Trip type: government_single
+  Vehicle: KL72C8861
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 13:40
+  Trip departure: 11:19
+  Vehicle work deadline: 21:19
+  Actual work end: 14:29
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:29
+  Route: THAMARASSERY MRF -> Perumanna Gp -> THAMARASSERY MRF
+  Stops: Perumanna Gp
+  Load: 1,500 kg
+  Route distance: 68.0 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹544
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 26:
+  Trip type: government_single
+  Vehicle: KL74C7032
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 13:58
+  Trip departure: 11:20
+  Vehicle work deadline: 21:20
+  Actual work end: 14:47
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:47
+  Route: THAMARASSERY MRF -> OLAVANNA -> THAMARASSERY MRF
+  Stops: OLAVANNA
+  Load: 1,500 kg
+  Route distance: 85.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹687
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 27:
+  Trip type: government_single
+  Vehicle: KL76D9719
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 14:16
+  Trip departure: 12:21
+  Vehicle work deadline: 22:21
+  Actual work end: 15:05
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:05
+  Route: THAMARASSERY MRF -> Chathamnagalam - CP -> THAMARASSERY MRF
+  Stops: Chathamnagalam - CP
+  Load: 1,500 kg
+  Route distance: 42.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹339
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 28:
+  Trip type: government_single
+  Vehicle: KL77B8261
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 14:35
+  Trip departure: 11:04
+  Vehicle work deadline: 21:04
+  Actual work end: 15:24
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:24
+  Route: THAMARASSERY MRF -> Valayam - CP -> THAMARASSERY MRF
+  Stops: Valayam - CP
+  Load: 1,500 kg
+  Route distance: 137.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,100
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 29:
+  Trip type: government_single
+  Vehicle: KL31S6148
+  Vehicle type: 6 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 14:54
+  Trip departure: 10:33
+  Vehicle work deadline: 20:33
+  Actual work end: 16:39
+  Post-disposal break: 15 minutes
+  Vehicle ready: 16:39
+  Route: THAMARASSERY MRF -> Calicut Corporation - Disposal - CP -> THAMARASSERY MRF
+  Stops: Calicut Corporation - Disposal - CP
+  Load: 4,000 kg
+  Route distance: 73.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,245
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 30:
+  Trip type: government_single
+  Vehicle: KL77A4908
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 14:52
+  Trip departure: 12:50
+  Vehicle work deadline: 18:28
+  Actual work end: 15:43
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:43
+  Route: VERRA MRF -> Kakkur - CP -> VERRA MRF
+  Stops: Kakkur - CP
+  Load: 1,600 kg
+  Route distance: 41.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹334
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 106.7%
+  WARNING: overload allowance used: +100 kg (6.7% above stated capacity)
+
+Trip 31:
+  Trip type: government_single
+  Vehicle: KL03Y0269
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 15:42
+  Trip departure: 12:11
+  Vehicle work deadline: 18:34
+  Actual work end: 16:31
+  Post-disposal break: 15 minutes
+  Vehicle ready: 16:31
+  Route: THAMARASSERY MRF -> Valayam H.K.S - CP -> THAMARASSERY MRF
+  Stops: Valayam H.K.S - CP
+  Load: 1,500 kg
+  Route distance: 137.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,100
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 32:
+  Trip type: government_single
+  Vehicle: KL11BY3797
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 10:23
+  Trip departure: 09:06
+  Vehicle work deadline: 19:06
+  Actual work end: 11:01
+  Post-disposal break: 15 minutes
+  Vehicle ready: 11:01
+  Route: MANJERI MRF -> Kavannoor - CP -> MANJERI MRF
+  Stops: Kavannoor - CP
+  Load: 1,000 kg
+  Route distance: 27.6 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹220
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 33:
+  Trip type: government_single
+  Vehicle: KL11CB0885
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 12:25
+  Trip departure: 10:42
+  Vehicle work deadline: 20:42
+  Actual work end: 13:03
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:03
+  Route: MANJERI MRF -> Mampad MCF -> MANJERI MRF
+  Stops: Mampad MCF
+  Load: 1,000 kg
+  Route distance: 37.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹297
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 66.7%
+
+Trip 34:
+  Trip type: government_single
+  Vehicle: KL12K4237
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 12:37
+  Trip departure: 10:15
+  Vehicle work deadline: 20:15
+  Actual work end: 13:38
+  Post-disposal break: 15 minutes
+  Vehicle ready: 13:38
+  Route: MANJERI MRF -> Melattur MCF -> MANJERI MRF
+  Stops: Melattur MCF
+  Load: 2,000 kg
+  Route distance: 48.4 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹387
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 35:
+  Trip type: government_single
+  Vehicle: KL18AD5062
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 13:02
+  Trip departure: 10:32
+  Vehicle work deadline: 20:32
+  Actual work end: 14:02
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:02
+  Route: MANJERI MRF -> Oorakam MCF -> MANJERI MRF
+  Stops: Oorakam MCF
+  Load: 2,000 kg
+  Route distance: 59.0 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹472
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 36:
+  Trip type: government_single
+  Vehicle: KL23R7051
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 13:25
+  Trip departure: 09:33
+  Vehicle work deadline: 19:33
+  Actual work end: 14:26
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:26
+  Route: MANJERI MRF -> Mangalam MCF -> MANJERI MRF
+  Stops: Mangalam MCF
+  Load: 2,000 kg
+  Route distance: 138.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,111
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 37:
+  Trip type: government_single
+  Vehicle: KL53S7433
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: CHUNGATHARA MRF PET
+  Disposal district: MALAPPURAM
+  Disposal arrival: 12:16
+  Trip departure: 08:44
+  Vehicle work deadline: 18:44
+  Actual work end: 14:01
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:01
+  Route: CHUNGATHARA MRF PET -> BSNL MCF NILAMBUR -> CHUNGATHARA MRF PET
+  Stops: BSNL MCF NILAMBUR
+  Load: 4,000 kg
+  Route distance: 31.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹532
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 38:
+  Trip type: government_single
+  Vehicle: KL50H9678
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 13:50
+  Trip departure: 11:22
+  Vehicle work deadline: 21:22
+  Actual work end: 14:50
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:50
+  Route: MANJERI MRF -> MUMMULLY -> MANJERI MRF
+  Stops: MUMMULLY
+  Load: 2,000 kg
+  Route distance: 49.4 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹395
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 39:
+  Trip type: government_single
+  Vehicle: KL56T6011
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 16:00
+  Trip departure: 12:33
+  Vehicle work deadline: 18:02
+  Actual work end: 17:01
+  Post-disposal break: 15 minutes
+  Vehicle ready: 17:01
+  Route: VERRA MRF -> Thenjippalam MCF -> THAMARASSERY MRF
+  Stops: Thenjippalam MCF
+  Load: 2,000 kg
+  Route distance: 109.6 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹877
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 40:
+  Trip type: government_single
+  Vehicle: KL07CH9273
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 14:14
+  Trip departure: 09:55
+  Vehicle work deadline: 19:55
+  Actual work end: 15:59
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:59
+  Route: MANJERI MRF -> Kuruva MCF -> MANJERI MRF
+  Stops: Kuruva MCF
+  Load: 4,000 kg
+  Route distance: 69.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,182
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 41:
+  Trip type: government_single
+  Vehicle: KL57AB0827
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 16:25
+  Trip departure: 12:40
+  Vehicle work deadline: 18:28
+  Actual work end: 17:25
+  Post-disposal break: 15 minutes
+  Vehicle ready: 17:25
+  Route: THAMARASSERY MRF -> PARAPPANANGADI MCF -> THAMARASSERY MRF
+  Stops: PARAPPANANGADI MCF
+  Load: 2,000 kg
+  Route distance: 128.2 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹1,026
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 42:
+  Trip type: government_single
+  Vehicle: KL33P5299
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 15:16
+  Trip departure: 10:17
+  Vehicle work deadline: 20:17
+  Actual work end: 17:01
+  Post-disposal break: 15 minutes
+  Vehicle ready: 17:01
+  Route: THAMARASSERY MRF -> Moonniyur MCF -> VERRA MRF -> THAMARASSERY MRF
+  Stops: Moonniyur MCF
+  Load: 4,000 kg
+  Route distance: 112.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,906
+  WARNING: trip exceeds 100 km
+  Empty return to home: 0.0 km to THAMARASSERY MRF
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 43:
+  Trip type: government_single
+  Vehicle: KL57AB5304
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 16:16
+  Trip departure: 12:45
+  Vehicle work deadline: 17:39
+  Actual work end: 17:16
+  Post-disposal break: 15 minutes
+  Vehicle ready: 17:16
+  Route: THAMARASSERY MRF -> Vallikkunnu MCF -> VERRA MRF -> THAMARASSERY MRF
+  Stops: Vallikkunnu MCF
+  Load: 2,000 kg
+  Route distance: 112.8 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹903
+  WARNING: trip exceeds 100 km
+  Empty return to home: 0.0 km to THAMARASSERY MRF
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 44:
+  Trip type: government_single
+  Vehicle: KL10AT9179
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 15:02
+  Trip departure: 10:20
+  Vehicle work deadline: 20:20
+  Actual work end: 16:59
+  Post-disposal break: 15 minutes
+  Vehicle ready: 16:59
+  Route: MANJERI MRF -> Pallikkal MCF -> MANJERI MRF
+  Stops: Pallikkal MCF
+  Load: 4,500 kg
+  Route distance: 71.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,216
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 45:
+  Trip type: government_single
+  Vehicle: KL53N4954
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 15:58
+  Trip departure: 13:30
+  Vehicle work deadline: 23:30
+  Actual work end: 16:46
+  Post-disposal break: 15 minutes
+  Vehicle ready: 16:46
+  Route: MANJERI MRF -> Pallikkal MCF -> MANJERI MRF
+  Stops: Pallikkal MCF
+  Load: 1,500 kg
+  Route distance: 71.5 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹8/km
+  Trip cost: ₹572
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 100.0%
+
+Trip 46:
+  Trip type: government_single
+  Vehicle: KL10BA8482
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 16:16
+  Trip departure: 11:34
+  Vehicle work deadline: 21:34
+  Actual work end: 18:16
+  Post-disposal break: 15 minutes
+  Vehicle ready: 18:16
+  Route: MANJERI MRF -> Vengara MCF -> MANJERI MRF
+  Stops: Vengara MCF
+  Load: 4,700 kg
+  Route distance: 68.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,158
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 104.4%
+  WARNING: overload allowance used: +200 kg (4.4% above stated capacity)
+
+Trip 47:
+  Trip type: government_single
+  Vehicle: KL10BF9158
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 17:12
+  Trip departure: 12:30
+  Vehicle work deadline: 22:30
+  Actual work end: 19:13
+  Post-disposal break: 15 minutes
+  Vehicle ready: 19:13
+  Route: MANJERI MRF -> Vengara MCF -> MANJERI MRF
+  Stops: Vengara MCF
+  Load: 4,700 kg
+  Route distance: 68.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,158
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 104.4%
+  WARNING: overload allowance used: +200 kg (4.4% above stated capacity)
+
+Trip 48:
+  Trip type: government_single
+  Vehicle: KL55X2362
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 18:08
+  Trip departure: 15:33
+  Vehicle work deadline: 24:00
+  Actual work end: 19:06
+  Post-disposal break: 15 minutes
+  Vehicle ready: 19:06
+  Route: MANJERI MRF -> Vengara MCF -> MANJERI MRF
+  Stops: Vengara MCF
+  Load: 1,900 kg
+  Route distance: 68.1 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹545
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 126.7%
+  WARNING: overload allowance used: +400 kg (26.7% above stated capacity)
+
+Trip 49:
+  Trip type: government_single
+  Vehicle: KL65U5159
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 18:32
+  Trip departure: 15:38
+  Vehicle work deadline: 24:00
+  Actual work end: 19:32
+  Post-disposal break: 15 minutes
+  Vehicle ready: 19:32
+  Route: MANJERI MRF -> Edarikode MCF -> MANJERI MRF
+  Stops: Edarikode MCF
+  Load: 2,000 kg
+  Route distance: 77.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹623
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 50:
+  Trip type: government_single
+  Vehicle: KL10BF9581
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: THIRUVALY BSK MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 13:43
+  Trip departure: 08:13
+  Vehicle work deadline: 18:13
+  Actual work end: 16:06
+  Post-disposal break: 15 minutes
+  Vehicle ready: 15:51
+  Route: MANJERI MRF -> Kalpakanchery MCF -> THIRUVALY BSK MRF -> MANJERI MRF
+  Stops: Kalpakanchery MCF
+  Load: 5,000 kg
+  Route distance: 100.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,706
+  WARNING: trip exceeds 100 km
+  Empty return to home: 12.2 km to MANJERI MRF
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 111.1%
+  WARNING: overload allowance used: +500 kg (11.1% above stated capacity)
+
+Trip 51:
+  Trip type: government_single
+  Vehicle: KL65U5189
+  Vehicle type: 4 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MANJERI MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 18:56
+  Trip departure: 15:33
+  Vehicle work deadline: 24:00
+  Actual work end: 19:56
+  Post-disposal break: 15 minutes
+  Vehicle ready: 19:56
+  Route: MANJERI MRF -> Thirunnavaya MCF -> MANJERI MRF
+  Stops: Thirunnavaya MCF
+  Load: 2,000 kg
+  Route distance: 107.4 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹859
+  WARNING: trip exceeds 100 km
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 52:
+  Trip type: government_single
+  Vehicle: KL10BH3614
+  Vehicle type: 6 Wheel
+  Pickup district(s): Malappuram
+  Disposal facility: MAMPAD MRF
+  Disposal district: MALAPPURAM
+  Disposal arrival: 12:39
+  Trip departure: 08:28
+  Vehicle work deadline: 18:28
+  Actual work end: 14:42
+  Post-disposal break: 15 minutes
+  Vehicle ready: 14:24
+  Route: MANJERI MRF -> KONDOTTY  MUNCIPALITY -> MAMPAD MRF -> MANJERI MRF
+  Stops: KONDOTTY  MUNCIPALITY
+  Load: 4,000 kg
+  Route distance: 86.9 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 5,000 kg
+  Capacity tolerance used: NO
+  Capacity status: WITHIN_STATED_CAPACITY
+  Vehicle rate: ₹17/km
+  Trip cost: ₹1,477
+  Empty return to home: 15.9 km to MANJERI MRF
+  Stated vehicle capacity: 4,500 kg
+  Vehicle utilization: 88.9%
+
+Trip 53:
+  Trip type: government_single
+  Vehicle: KL57AB7807
+  Vehicle type: 4 Wheel
+  Pickup district(s): Kozhikode
+  Disposal facility: THAMARASSERY MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 16:49
+  Trip departure: 13:58
+  Vehicle work deadline: 20:33
+  Actual work end: 17:49
+  Post-disposal break: 15 minutes
+  Vehicle ready: 17:49
+  Route: THAMARASSERY MRF -> Calicut Corporation - Sweeping - CP -> THAMARASSERY MRF
+  Stops: Calicut Corporation - Sweeping - CP
+  Load: 2,000 kg
+  Route distance: 73.3 km
+  Travel-time source: ORS duration
+  Vehicle selection: Government single route: no compatible B2B pickup could be added within capacity and timing constraints.
+  Permitted vehicle capacity: 2,500 kg
+  Capacity tolerance used: YES
+  Capacity status: TOLERANCE_OVERLOAD
+  Fleet tolerance approval: YES
+  Vehicle rate: ₹8/km
+  Trip cost: ₹586
+  Stated vehicle capacity: 1,500 kg
+  Vehicle utilization: 133.3%
+  WARNING: overload allowance used: +500 kg (33.3% above stated capacity)
+
+Trip 54:
+  Trip type: FTP external disposal
+  Vehicle: EXTERNAL-FTP
+  Vehicle type: EXTERNAL FTP CARRIER (not maintained in vehicle file)
+  Pickup district(s): Kozhikode
+  Disposal facility: VERRA MRF
+  Disposal district: KOZHIKODE
+  Disposal arrival: 16:46
+  Route: Thamarassery FTP -> VERRA MRF (upstream external pickup not modelled)
+  Stops: Thamarassery FTP
+  Load: 7,000 kg
+  Route distance: 5.7 km
+  Travel-time source: ORS duration
+  Vehicle selection: External FTP disposal appointment; maintained-fleet pickup selection does not apply.
+  Cost status: MANUAL QUOTE REQUIRED
+  Trip cost: NOT INCLUDED IN TOTALS
+  Final-home policy: External FTP carrier arrives at its reserved disposal appointment; pickup routing is outside the maintained fleet.
+
+LONG-TRIP REVIEW
+----------------------------------------
+  KL41T9385: 145.6 km; stops: Vanimmal H.K.S - CP
+  KL11BX8662: 131.9 km; stops: Vettom HKS MCF
+  KL11BY3703: 142.8 km; stops: Ponnani MCF 2
+  KL57AA7163: 128.2 km; stops: Parappanagadi H.K.S MCF
+  KL48R6761: 112.8 km; stops: Vallikkunnu H.K.S MCF
+  KL56T6011: 110.3 km; stops: Kavilumpara
+  KL57AB5348: 119.2 km; stops: VADAKARA MUNICIPALITY
+  KL77B8261: 137.5 km; stops: Valayam - CP
+  KL03Y0269: 137.5 km; stops: Valayam H.K.S - CP
+  KL23R7051: 138.9 km; stops: Mangalam MCF
+  KL56T6011: 109.6 km; stops: Thenjippalam MCF
+  KL57AB0827: 128.2 km; stops: PARAPPANANGADI MCF
+  KL33P5299: 112.1 km; stops: Moonniyur MCF
+  KL57AB5304: 112.8 km; stops: Vallikkunnu MCF
+  KL10BF9581: 100.3 km; stops: Kalpakanchery MCF
+  KL65U5189: 107.4 km; stops: Thirunnavaya MCF
+
+PER-DEPOT SUMMARY  (grouped by each vehicle's home facility)
+----------------------------------------
+
+MANJERI MRF:
+  Vehicles: 22
+  Stops: 22
+  Pickup: 53,500 kg
+  Distance: 1,689.1 km
+
+THAMARASSERY MRF:
+  Vehicles: 19
+  Stops: 25
+  Pickup: 46,800 kg
+  Distance: 2,102.6 km
+
+VERRA MRF:
+  Vehicles: 4
+  Stops: 5
+  Pickup: 12,600 kg
+  Distance: 296.0 km
+
+EXTERNAL FTP (NO HOME):
+  Vehicles: 1
+  Stops: 1
+  Pickup: 7,000 kg
+  Distance: 5.7 km
+
+CHUNGATHARA MRF PET:
+  Vehicles: 1
+  Stops: 1
+  Pickup: 4,000 kg
+  Distance: 31.3 km
+
+KONARI MRF:
+  Vehicles: 1
+  Stops: 1
+  Pickup: 3,000 kg
+  Distance: 29.8 km
+
+ROUTE SUMMARY
+----------------------------------------
+Vehicle      Depot                  Stops  Pickup (kg)  Disposals  Distance (km)  Work time   Eff (kg/km) Cost (₹)    
+----------------------------------------------------------------------------------------------------------------------
+EXTERNAL-FTP EXTERNAL FTP           1      7,000        1          5.7            UNKNOWN     1230.2      QUOTE REQ   
+KL10BF9581   MANJERI MRF            1      5,000        1          100.3          7h 53m      49.8        1,706       
+KL10BA8482   MANJERI MRF            1      4,700        1          68.1           6h 42m      69.0        1,158       
+KL10BF9158   MANJERI MRF            1      4,700        1          68.1           6h 43m      69.0        1,158       
+KL10AT9179   MANJERI MRF            1      4,500        1          71.5           6h 39m      62.9        1,216       
+KL07CH9273   MANJERI MRF            1      4,000        1          69.5           6h 04m      57.5        1,182       
+KL10BH3614   MANJERI MRF            1      4,000        1          86.9           6h 14m      46.1        1,477       
+KL18AC5130   THAMARASSERY MRF       1      4,000        1          98.4           6h 32m      40.6        1,673       
+KL31S6148    THAMARASSERY MRF       1      4,000        1          73.3           6h 06m      54.6        1,245       
+KL33P5299    THAMARASSERY MRF       1      4,000        1          112.1          6h 44m      35.7        1,906       
+KL53S7433    CHUNGATHARA MRF PET    1      4,000        1          31.3           5h 17m      127.7       532         
+KL57AA7163   VERRA MRF              1      4,000        1          128.2          7h 00m      31.2        2,179       
+KL57AB7807   THAMARASSERY MRF       2      3,600        2          129.2          7h 16m      27.9        1,034       
+KL57AB0827   THAMARASSERY MRF       2      3,500        2          188.0          8h 57m      18.6        1,504       
+KL12P5285    THAMARASSERY MRF       1      3,000        1          54.8           4h 37m      54.8        931         
+KL56T6011    THAMARASSERY MRF       2      3,000        2          219.9          8h 59m      13.6        1,759       
+KL57AB5304   THAMARASSERY MRF       3      3,000        2          192.2          9h 37m      15.6        1,538       
+KL57AC8803   VERRA MRF              1      3,000        1          38.5           4h 21m      77.9        654         
+KL57X7639    VERRA MRF              1      3,000        1          27.8           4h 09m      107.8       473         
+KL71C224     KONARI MRF             1      3,000        1          29.8           4h 16m      100.7       506         
+KL77A4908    VERRA MRF              2      2,600        2          101.5          7h 15m      25.6        812         
+KL03Y0269    THAMARASSERY MRF       2      2,500        2          183.4          7h 57m      13.6        1,467       
+KL11BX8662   MANJERI MRF            1      2,000        1          131.9          4h 46m      15.2        1,055       
+KL11BY3703   MANJERI MRF            1      2,000        1          142.8          4h 56m      14.0        1,142       
+KL12K4237    MANJERI MRF            1      2,000        1          48.4           3h 23m      41.4        387         
+KL18AD5062   MANJERI MRF            1      2,000        1          59.0           3h 30m      33.9        472         
+KL23R7051    MANJERI MRF            1      2,000        1          138.9          4h 53m      14.4        1,111       
+KL48R6761    THAMARASSERY MRF       1      2,000        1          112.8          4h 31m      17.7        903         
+KL50H9678    MANJERI MRF            1      2,000        1          49.4           3h 28m      40.5        395         
+KL65U5159    MANJERI MRF            1      2,000        1          77.9           3h 54m      25.7        623         
+KL65U5189    MANJERI MRF            1      2,000        1          107.4          4h 23m      18.6        859         
+KL26M7220    THAMARASSERY MRF       1      2,000        1          57.8           3h 36m      34.6        462         
+KL55X2362    MANJERI MRF            1      1,900        1          68.1           3h 33m      27.9        545         
+KL57AB5348   THAMARASSERY MRF       1      1,800        1          119.2          4h 24m      15.1        954         
+KL10BE5514   MANJERI MRF            1      1,500        1          53.9           2h 58m      27.8        431         
+KL10BL0599   MANJERI MRF            1      1,500        1          71.3           3h 12m      21.0        570         
+KL53N4954    MANJERI MRF            1      1,500        1          71.5           3h 16m      21.0        572         
+KL57W0846    THAMARASSERY MRF       1      1,500        1          41.1           2h 43m      36.5        329         
+KL72C8861    THAMARASSERY MRF       1      1,500        1          68.0           3h 10m      22.1        544         
+KL74C7032    THAMARASSERY MRF       1      1,500        1          85.9           3h 27m      17.5        687         
+KL76D9719    THAMARASSERY MRF       1      1,500        1          42.3           2h 44m      35.4        339         
+KL41T9385    THAMARASSERY MRF       1      1,500        1          145.6          4h 30m      10.3        1,165       
+KL77B8261    THAMARASSERY MRF       1      1,500        1          137.5          4h 20m      10.9        1,100       
+KL57Q7033    THAMARASSERY MRF       1      1,400        1          41.0           2h 35m      34.1        328         
+KL10BL3905   MANJERI MRF            1      1,200        1          90.8           3h 08m      13.2        726         
+KL10BK5898   MANJERI MRF            1      1,000        1          48.7           2h 15m      20.5        390         
+KL11BY3797   MANJERI MRF            1      1,000        1          27.6           1h 55m      36.3        220         
+KL11CB0885   MANJERI MRF            1      1,000        1          37.1           2h 21m      26.9        297         
+
+MANUAL REVIEW / DEFERRED LOCATIONS
+----------------------------------------
+Total manual-review entries: 3
+Total affected locations: 9
+
+Reason summary:
+  B2B_UNDERUTILIZED: 9 location(s)
+
+Location details:
+  Possible B2B cluster (not assigned): Safemoon lulu, PARCO HOSPITAL VADAKARA, Govt. Medical College, Kozhikode - Default
+    Combined waste: 520 kg
+    Pickup district(s): Kozhikode
+    Vehicle not selected: KL57AB5348
+    Vehicle home facility: THAMARASSERY MRF
+    Stated vehicle capacity: 1,500 kg
+    Permitted vehicle capacity: 2,500 kg
+    Reason code: B2B_UNDERUTILIZED
+    Why deferred: This compatible B2B group totals 520 kg, below the 800 kg automatic-dispatch minimum (80% of the 1,000 kg B2B route ceiling).
+    Suggested action: Combine with compatible same-district, same-material demand or approve a low-utilization exception.
+  Possible B2B cluster (not assigned): KOTTAKKAL SHINE, DAMOSA PALLIKKAL, ALMAS KOTTAKKAL, EDAPPAL FORUM MALL, DISTRICT HOSPITAL NILAMBUR
+    Combined waste: 540 kg
+    Pickup district(s): Malappuram
+    Vehicle not selected: KL71L0416
+    Vehicle home facility: MANJERI MRF
+    Stated vehicle capacity: 1,500 kg
+    Permitted vehicle capacity: 2,500 kg
+    Reason code: B2B_UNDERUTILIZED
+    Why deferred: This compatible B2B group totals 540 kg, below the 800 kg automatic-dispatch minimum (80% of the 1,000 kg B2B route ceiling).
+    Suggested action: Combine with compatible same-district, same-material demand or approve a low-utilization exception.
+  Single B2B point: DM WIMS HOSPITAL - Default
+    Requested waste: 510 kg
+    Pickup district(s): Wayanad
+    Vehicle not selected: KL71L0416
+    Vehicle home facility: MANJERI MRF
+    Stated vehicle capacity: 1,500 kg
+    Permitted vehicle capacity: 2,500 kg
+    Reason code: B2B_UNDERUTILIZED
+    Why deferred: This compatible B2B group totals 510 kg, below the 800 kg automatic-dispatch minimum (80% of the 1,000 kg B2B route ceiling).
+    Suggested action: Combine with compatible same-district, same-material demand or approve a low-utilization exception.
+
+DISPOSAL SITE CAPACITY
+----------------------------------------
+(single flat Capacity per facility -- no per-waste-type sub-capacity in current data, see NOTES)
+
+THAMARASSERY MRF (KOZHIKODE):
+  Total delivered: 34,000 / 100,000 kg effective operating capacity (34.0%) ✓
+CHUNGATHARA MRF PET (MALAPPURAM):
+  Total delivered: 4,000 / 6,000 kg effective operating capacity (66.7%) ✓
+MAMPAD MRF (MALAPPURAM):
+  Total delivered: 4,000 / 6,000 kg effective operating capacity (66.7%) ✓
+VERRA MRF (KOZHIKODE):
+  Total delivered: 26,600 / 48,000 kg effective operating capacity (55.4%) ✓
+MANJERI MRF (MALAPPURAM):
+  Total delivered: 44,500 / 100,000 kg effective operating capacity (44.5%) ✓
+THIRUVALY BSK MRF (MALAPPURAM):
+  Total delivered: 5,000 / 9,600 kg effective operating capacity (52.1%) ✓
+KINALOOR TRF (KOZHIKODE):
+  Total delivered: 5,800 / 14,400 kg effective operating capacity (40.3%) ✓
+KONARI MRF (KOZHIKODE):
+  Total delivered: 3,000 / 19,200 kg effective operating capacity (15.6%) ✓
+
+CAPACITY VIOLATIONS
+----------------------------------------
+  None -- capacity is enforced as a hard constraint during assignment
+  in this pipeline (fs.can_accept), so overflow cannot occur structurally.
+
+DISPOSAL SITE UTILIZATION
+----------------------------------------
+MANJERI MRF:
+  Total visits: 20
+  First arrival: 10:11
+  Last unloading completion: 19:41
+  Peak arrival hour: 10:00 (4 vehicles, 5,000 kg arriving)
+  Facility throughput limit: 5,000 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 1 min
+
+THAMARASSERY MRF:
+  Total visits: 19
+  First arrival: 09:49
+  Last unloading completion: 17:34
+  Peak arrival hour: 13:00 (4 vehicles, 5,900 kg arriving)
+  Facility throughput limit: 5,000 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 900 kg; excess is queued.
+
+VERRA MRF:
+  Total visits: 9
+  First arrival: 10:17
+  Last unloading completion: 19:24
+  Peak arrival hour: 10:00 (2 vehicles, 2,000 kg arriving)
+  Facility throughput limit: 4,000 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+
+KINALOOR TRF:
+  Total visits: 2
+  First arrival: 11:09
+  Last unloading completion: 14:09
+  Peak arrival hour: 11:00 (1 vehicles, 1,800 kg arriving)
+  Facility throughput limit: 1,200 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 600 kg; excess is queued.
+
+KONARI MRF:
+  Total visits: 1
+  First arrival: 11:34
+  Last unloading completion: 12:42
+  Peak arrival hour: 11:00 (1 vehicles, 3,000 kg arriving)
+  Facility throughput limit: 1,600 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 1,400 kg; excess is queued.
+
+CHUNGATHARA MRF PET:
+  Total visits: 1
+  First arrival: 12:16
+  Last unloading completion: 13:46
+  Peak arrival hour: 12:00 (1 vehicles, 4,000 kg arriving)
+  Facility throughput limit: 500 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 3,500 kg; excess is queued.
+
+THIRUVALY BSK MRF:
+  Total visits: 1
+  First arrival: 13:43
+  Last unloading completion: 15:36
+  Peak arrival hour: 13:00 (1 vehicles, 5,000 kg arriving)
+  Facility throughput limit: 800 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 4,200 kg; excess is queued.
+
+MAMPAD MRF:
+  Total visits: 1
+  First arrival: 12:39
+  Last unloading completion: 14:09
+  Peak arrival hour: 12:00 (1 vehicles, 4,000 kg arriving)
+  Facility throughput limit: 500 kg/hour
+  Average queue wait: 0 min
+  Maximum queue wait: 0 min
+  WARNING: peak-hour arrivals exceed throughput by 3,500 kg; excess is queued.
+
+NOTES -- differences from the reference report format
+----------------------------------------
+  - All route distances require cached ORS driving-hgv road data;
+    straight-line distance is never used as a routing substitute.
+  - ORS durations are used when present in the cache. Older distance-only
+    cache entries use a clearly labeled 30 km/h planning estimate.
+  - The 2,500 kg 4 Wheel limit, 5,000 kg 6 Wheel limit, and configured 10% other-vehicle capacity tolerance are operational
+    planning allowance, not confirmation that overloading is legal or safe.
+  - Vehicle cost rates are ₹8/km for 4 Wheel vehicles and ₹17/km for 6 Wheel vehicles.
+    Other maintained vehicle types use ₹8/km.
+  - No per-waste-type facility sub-capacity (mixed/recycle/reject/cloth)
+    exists in facility1.xlsx -- only one flat Capacity per facility.
+  - Effective capacity is the lower of stated daily capacity and
+    capacity/hour multiplied by scheduled operating hours.
+  - Facility reservations use an insertion-safe time calendar. Hourly
+    throughput controls start slots; loading takes 90 min/2,000 kg and unloading takes 45 min/2,000 kg.
+  - Collection, facility-arrival, unload-start, and unload-end times are
+    stored directly for audit.
+
+============================================================

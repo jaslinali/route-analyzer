@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Route & Coordinate Checker</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <aside>
+      <header>
+        <p class="eyebrow">Dispatch data QA</p>
+        <h1>Route & Coordinate Checker</h1>
+        <p id="summary" class="muted">Loading workbook coordinates…</p>
+      </header>
+
+      <section class="controls">
+        <span class="control-label">Districts</span>
+        <details id="district-dropdown" class="multi-select">
+          <summary id="district-summary">All districts</summary>
+          <div id="district-options" class="multi-select-options" role="group" aria-label="Filter map points and trips by districts"></div>
+        </details>
+        <p class="hint district-hint">Open the dropdown and tick one or more districts.</p>
+        <button id="reset-all" class="secondary">Reset filters and routes</button>
+      </section>
+
+      <section class="selected-point-panel">
+        <div class="section-heading">
+          <h2>Selected collection point</h2>
+        </div>
+        <div id="selected-point" class="hint">Click a collection-point marker to see its details.</div>
+      </section>
+
+      <section class="route-panel">
+        <div class="section-heading">
+          <h2>Route check</h2>
+          <button id="clear-route" class="text-button">Clear</button>
+        </div>
+        <p class="hint">Click “Set start” and “Set end” in marker details, then check the ORS round trip from start to end and back.</p>
+        <div class="route-point"><span>Start</span><strong id="route-start">Not selected</strong></div>
+        <div class="route-point"><span>End</span><strong id="route-end">Not selected</strong></div>
+        <button id="check-route" class="primary" disabled>Check round trip</button>
+        <div id="route-result" class="result" hidden></div>
+      </section>
+
+      <section class="schedule-panel">
+        <div class="section-heading">
+          <h2>Vehicle trips</h2>
+          <span id="schedule-count" class="badge">0</span>
+        </div>
+        <label for="vehicle-search">Search vehicle</label>
+        <input id="vehicle-search" type="search" placeholder="Vehicle number…" autocomplete="off">
+        <label for="vehicle-select">Vehicle</label>
+        <select id="vehicle-select" aria-label="Filter trips by vehicle"></select>
+        <label for="schedule-select">Trip</label>
+        <select id="schedule-select" aria-label="Select scheduled trip"></select>
+        <div id="schedule-detail" class="hint"></div>
+        <div id="trip-stop-list" class="trip-stop-list"></div>
+        <button id="check-scheduled-route" class="primary" disabled>Show trips on ORS roads</button>
+      </section>
+
+      <section class="list-panel">
+        <div class="section-heading">
+          <h2>Points</h2>
+          <span id="visible-count" class="badge">0</span>
+        </div>
+        <div id="point-list"></div>
+      </section>
+
+      <footer>
+        <div><strong id="change-count">0</strong> corrected marker(s)</div>
+        <button id="export" class="primary" disabled>Export corrected workbooks</button>
+        <p id="export-result" class="hint"></p>
+      </footer>
+    </aside>
+    <div id="map" aria-label="Coordinate review map"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS and editor files
+.DS_Store
+*.swp
+*.swo
+
+# Excel temporary and interrupted-save files
+~$*.xlsx
+*.tmp.xlsx
+
+# Generated exports and persistent runtime storage
+coordinate_exports/
+storage/
+
+# ORS runtime caches
+ors_route_cache.json
+ors_route_cache.json.tmp
+
+# Logs
+*.log
