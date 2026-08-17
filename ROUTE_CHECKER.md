@@ -89,3 +89,24 @@ containing the old and new coordinates.
 - Coordinates involved in `ORS_UNROUTABLE` pairs in the selected distance cache
 
 Warnings are review aids, not automatic proof that a coordinate is wrong.
+
+## Deploy on Render
+
+This project requires a Python web service and cannot run as a Netlify static
+site. Deployment settings are included in `render.yaml`.
+
+1. Push this directory to a private GitHub repository.
+2. In Render, choose **New > Blueprint** and connect the repository.
+3. Enter `ORS_API_KEY` when Render requests the secret value.
+4. Create the service and open the generated `onrender.com` URL.
+
+Render runs this production command from the included Blueprint:
+
+```bash
+python route_checker.py --host 0.0.0.0 --port $PORT --no-browser
+```
+
+The free service filesystem is temporary, so generated exports and the ORS
+route cache can be lost on redeploy. The Excel source workbooks remain available
+because they are deployed from the repository. Use a paid persistent disk if
+runtime exports and cache files must survive deployments.

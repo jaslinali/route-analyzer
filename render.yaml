@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: route-coordinate-checker
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python route_checker.py --host 0.0.0.0 --port $PORT --no-browser
+    healthCheckPath: /
+    envVars:
+      - key: ORS_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.11
